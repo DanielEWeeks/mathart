@@ -106,14 +106,14 @@ function drawMyDesign() {
           var hueC = (hueA + 30) % 360;
           xshift = random(incX/3)*randomSign();
           yshift = random(incY/3)*randomSign();
-          myScaledCanvas.fill(hueA, 30, 100, 0.2);
+          myScaledCanvas.fill(hueA, 40, 100, 0.4);
           myScaledCanvas.circle(xpos,ypos,diameter/1.5);
           // shuffle(palette, true);
-          myScaledCanvas.fill(hueB, 30, 100, 0.2);
+          myScaledCanvas.fill(hueB, 40, 100, 0.4);
           myScaledCanvas.circle(xpos + xshift,ypos + yshift,diameter/1.5);
           xshift = random(incX/3)*randomSign();
           yshift = random(incY/3)*randomSign();
-          myScaledCanvas.fill(hueC, 30, 100, 0.2);
+          myScaledCanvas.fill(hueC, 40, 100, 0.4);
           myScaledCanvas.circle(xpos + xshift,ypos + yshift,diameter/1.5);
 
           // myScaledCanvas.text(floor(hueA),xpos,ypos);
